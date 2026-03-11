@@ -1,0 +1,108 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 3342 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 792 Tm (OpenClaw Repository Technical Report) Tj
+1 0 0 1 50 778 Tm () Tj
+1 0 0 1 50 764 Tm (1\) Positioning) Tj
+1 0 0 1 50 750 Tm (OpenClaw is a multi-channel personal AI assistant gateway. A single Gateway process) Tj
+1 0 0 1 50 736 Tm (acts as the control plane and connects messaging channels, operator clients, and device nodes.) Tj
+1 0 0 1 50 722 Tm () Tj
+1 0 0 1 50 708 Tm (2\) Monorepo Structure) Tj
+1 0 0 1 50 694 Tm (- src/: TypeScript core \(CLI, gateway, routing, infra, plugins\)) Tj
+1 0 0 1 50 680 Tm (- extensions/: channel and capability extensions) Tj
+1 0 0 1 50 666 Tm (- apps/: native clients \(macOS, iOS, Android\)) Tj
+1 0 0 1 50 652 Tm (- ui/: control UI) Tj
+1 0 0 1 50 638 Tm (- docs/: Mintlify documentation) Tj
+1 0 0 1 50 624 Tm (- scripts/: CI, release, and maintenance scripts) Tj
+1 0 0 1 50 610 Tm () Tj
+1 0 0 1 50 596 Tm (3\) Technology Stack) Tj
+1 0 0 1 50 582 Tm (- Runtime: Node >= 22.12, ESM, pnpm workspace) Tj
+1 0 0 1 50 568 Tm (- Language: TypeScript dominant, plus Swift and Kotlin) Tj
+1 0 0 1 50 554 Tm (- CLI: commander + clack prompts + osc-progress) Tj
+1 0 0 1 50 540 Tm (- Gateway transport: WebSocket JSON protocol, Express-based HTTP surfaces) Tj
+1 0 0 1 50 526 Tm (- Typing/schemas: TypeBox + JSON schema generation) Tj
+1 0 0 1 50 512 Tm (- Validation/parsing: AJV, Zod) Tj
+1 0 0 1 50 498 Tm () Tj
+1 0 0 1 50 484 Tm (4\) Frontend and Native Apps) Tj
+1 0 0 1 50 470 Tm (- ui/: Vite + Lit + signals + Vitest) Tj
+1 0 0 1 50 456 Tm (- Android: Kotlin + Jetpack Compose + CameraX + OkHttp) Tj
+1 0 0 1 50 442 Tm (- macOS/iOS: Swift package/project setup, Sparkle updates, swift-log, subprocess tooling) Tj
+1 0 0 1 50 428 Tm () Tj
+1 0 0 1 50 414 Tm (5\) Extension Ecosystem) Tj
+1 0 0 1 50 400 Tm (The package exports many plugin-sdk subpaths and ships numerous extensions) Tj
+1 0 0 1 50 386 Tm (\(telegram, slack, discord, signal, matrix, msteams, zalo, voice-call, etc.\).) Tj
+1 0 0 1 50 372 Tm (This supports modular iteration while preserving a shared protocol contract.) Tj
+1 0 0 1 50 358 Tm () Tj
+1 0 0 1 50 344 Tm (6\) Testing and CI) Tj
+1 0 0 1 50 330 Tm (- Unit/integration: pnpm test) Tj
+1 0 0 1 50 316 Tm (- E2E: pnpm test:e2e) Tj
+1 0 0 1 50 302 Tm (- Live/provider tests: pnpm test:live) Tj
+1 0 0 1 50 288 Tm (- Coverage thresholds in vitest config: lines/functions/statements 70%, branches 55%) Tj
+1 0 0 1 50 274 Tm (- CI uses change-scope detection to skip unnecessary heavy jobs.) Tj
+1 0 0 1 50 260 Tm () Tj
+1 0 0 1 50 246 Tm (7\) Security Model) Tj
+1 0 0 1 50 232 Tm (SECURITY.md describes a personal-assistant trust model \(single trusted operator boundary\).) Tj
+1 0 0 1 50 218 Tm (Authenticated callers are trusted operators; plugins are in-process trusted code.) Tj
+1 0 0 1 50 204 Tm (Findings require reproducible impact tied to documented trust boundaries.) Tj
+1 0 0 1 50 190 Tm () Tj
+1 0 0 1 50 176 Tm (8\) Codebase Scale Snapshot) Tj
+1 0 0 1 50 162 Tm (A local scan counted roughly:) Tj
+1 0 0 1 50 148 Tm (- TypeScript: ~1,140,547 lines) Tj
+1 0 0 1 50 134 Tm (- Markdown: ~158,854 lines) Tj
+1 0 0 1 50 120 Tm (- Swift: ~94,996 lines) Tj
+1 0 0 1 50 106 Tm (- Kotlin: ~22,253 lines) Tj
+1 0 0 1 50 92 Tm () Tj
+1 0 0 1 50 78 Tm (9\) Strengths and Challenges) Tj
+1 0 0 1 50 64 Tm (Strengths: unified control plane, broad channel support, plugin modularity,) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 2 0 R >>
+endobj
+4 0 obj
+<< /Length 638 >>
+stream
+BT
+/F1 11 Tf
+1 0 0 1 50 792 Tm (strong docs/testing discipline, explicit trust model.) Tj
+1 0 0 1 50 778 Tm (Challenges: system complexity, live-test variability/cost, plugin trust risk,) Tj
+1 0 0 1 50 764 Tm (version synchronization across CLI/mobile/desktop/docs.) Tj
+1 0 0 1 50 750 Tm () Tj
+1 0 0 1 50 736 Tm (10\) Conclusion) Tj
+1 0 0 1 50 722 Tm (OpenClaw is best described as an assistant platform rather than a single bot.) Tj
+1 0 0 1 50 708 Tm (Its architecture combines a TypeScript gateway core, native device nodes,) Tj
+1 0 0 1 50 694 Tm (and extensible plugins, backed by strong documentation and layered quality gates.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [ 3 0 R 5 0 R ] /Count 2 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000003473 00000 n 
+0000003599 00000 n 
+0000004288 00000 n 
+0000004414 00000 n 
+0000004479 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+4528
+%%EOF
